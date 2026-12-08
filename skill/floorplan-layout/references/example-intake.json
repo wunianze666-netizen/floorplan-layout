@@ -1,0 +1,30 @@
+{
+  "drawing": {
+    "state": "bare",
+    "evidence": ["合成示例图只有净轮廓、入口与采光窗，尚未布置工位或配套。"]
+  },
+  "pending": ["示例通行宽度是测试条件。真实项目需复核门洞、机电和家具选型。"],
+  "project": {
+    "schema": 1,
+    "title": "临窗小团队办公室",
+    "geometry": {
+      "unit": "mm",
+      "source": "自制样例 9.8 × 7.2 m 矩形底图",
+      "confirmed": true,
+      "outline": [[0,0],[9800,0],[9800,7200],[0,7200]],
+      "exits": [{"name":"南入口","segment":[[920,0],[2220,0]]}],
+      "windows": [{"name":"北窗","segment":[[1300,7200],[8250,7200]],"sill_mm":850,"head_mm":2450}],
+      "ceiling_mm": 2850
+    },
+    "requirements": {
+      "desks": 6,
+      "meeting_seats":[4],
+      "pantry":1,
+      "aisle_mm":1000,
+      "options":2,
+      "style":"自然木色",
+      "priorities":["visitor","comfort"],
+      "visitor_entries":["南入口"]
+    }
+  }
+}
